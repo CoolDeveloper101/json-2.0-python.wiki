@@ -1,4 +1,5 @@
 Welcome to the json-2.0-python wiki!
+Here is an example on how to use this module.
 
 ```python
 class User:
