@@ -15,7 +15,7 @@ class User:
     
 test_user = User("testing", '1234', 'testing@email.com')
 
-# Let's say I want to store this test_user. So we can do:
+# Let's say I want to store this test_user. So I can do:
 
 import json2
 
